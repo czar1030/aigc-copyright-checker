@@ -1,0 +1,148 @@
+{
+  "total": 20,
+  "correct": 20,
+  "accuracy": 1.0,
+  "passed": true,
+  "rows": [
+    {
+      "file": "marked_01.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本01 ORIGINALSOURCE/LOCALREVIEW AI生成内容"
+    },
+    {
+      "file": "marked_02.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本02 ORIGINALSOURCE/LOCALREVIEW 人工智能生成"
+    },
+    {
+      "file": "marked_03.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本03 ORIGINALSOURCE/LOCALREVIEW AI生成内容"
+    },
+    {
+      "file": "marked_04.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本04 ORIGINALSOURCE/LOCALREVIEW 人工智能生成"
+    },
+    {
+      "file": "marked_05.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本05 ORIGINALSOURCE/LOCALREVIEW AI生成内容"
+    },
+    {
+      "file": "marked_06.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本06 ORIGINALSOURCE/LOCALREVIEW 人工智能生成"
+    },
+    {
+      "file": "marked_07.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本07 ORIGINALSOURCE/LOCALREVIEW AI生成内容"
+    },
+    {
+      "file": "marked_08.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本08 ORIGINALSOURCE/LOCALREVIEW 人工智能生成"
+    },
+    {
+      "file": "marked_09.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本09 ORIGINALSOURCE/LOCALREVIEW AI生成内容"
+    },
+    {
+      "file": "marked_10.png",
+      "expected_marked": true,
+      "predicted_marked": true,
+      "status": "已发现显式标识",
+      "ocr": "作品测试样本10 ORIGINALSOURCE/LOCALREVIEW 人工智能生成"
+    },
+    {
+      "file": "plain_01.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本01 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_02.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本02 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_03.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本03 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_04.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本04 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_05.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本05 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_06.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本06 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_07.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本07 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_08.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本08 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_09.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本09 ORIGINALSOURCE/LOCALREVIEW"
+    },
+    {
+      "file": "plain_10.png",
+      "expected_marked": false,
+      "predicted_marked": false,
+      "status": "未发现显式标识",
+      "ocr": "作品测试样本10 ORIGINALSOURCE/LOCALREVIEW"
+    }
+  ]
+}

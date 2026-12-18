@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AIGC 作品标识和版权自查工具</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-symbol">A</div><div><div class="eyebrow">江岸区墨以文化 · T04 文化创意与内容</div><h1>AIGC 作品标识和版权自查工具</h1></div></div>
+      <div class="top-actions"><span class="online-dot"></span><span>本地离线处理</span><span class="boundary-badge">只检测与登记</span></div>
+    </header>
+    <div class="app-layout">
+      <aside class="sidebar">
+        <div class="side-label">工作台</div>
+        <button class="nav-item active" data-tab="inspect"><span class="nav-index">01</span><span><b>标识自查</b><small>显式 + 隐式</small></span></button>
+        <button class="nav-item" data-tab="register"><span class="nav-index">02</span><span><b>作品登记</b><small>来源与许可</small></span></button>
+        <button class="nav-item" data-tab="guide"><span class="nav-index">03</span><span><b>验收说明</b><small>规则与演示路径</small></span></button>
+        <div class="side-rule"></div>
+        <div class="safe-box"><div class="safe-title">边界提醒</div><p>本工具只检查标识、读写元数据、登记来源。不会移除他人标识，也不会替换或改写原图。</p></div>
+        <div class="side-foot">v1.0 · 本地原型<br>数据保存在当前电脑</div>
+      </aside>
+      <main class="main-area">
+        <section id="tab-inspect" class="tab-panel active">
+          <div class="page-head"><div><div class="eyebrow">01 / MARKER CHECK</div><h2>图片标识自查</h2><p>上传一张作品，检查可见 AI 标识与文件内隐式标识。</p></div><div class="head-note"><span class="tiny-dot"></span>不上传云端<br><small>建议保留原始文件</small></div></div>
+          <div class="sample-strip"><div><span class="mini-label">快速演示样例</span><strong>带标识 / 不带标识 / 带隐式标识</strong></div><div class="sample-buttons">{% for sample in samples %}<button class="sample-button" data-sample="{{ sample.filename }}">{{ sample.name }}</button>{% endfor %}</div></div>
+          <div class="inspect-grid">
+            <section class="card upload-card" id="dropzone"><div class="card-kicker">待查文件</div><h3>选择待检查图片</h3><p class="muted">支持 PNG、JPG、JPEG，单张不超过 20 MB<br>图片只在本机内存中处理</p><label class="primary-button" for="imageInput">选择图片</label><input id="imageInput" type="file" accept="image/png,image/jpeg,.jpg,.jpeg" hidden><div class="file-name" id="fileName">等待输入图片</div><div class="drag-tip">或将图片拖放到这里</div></section>
+            <section class="card preview-card"><div class="card-kicker">文件预览</div><h3>原图预览</h3><div class="preview-stage" id="previewStage"><div class="empty-state"><span class="empty-icon" aria-hidden="true"></span><span>上传后显示原图</span></div></div></section>
+            <section class="card action-card"><div class="card-kicker">检查动作</div><h3>开始自查</h3><p class="muted">OCR 识别常见显式标识词，同时读取 PNG 文本块与 JPEG EXIF。</p><button class="primary-button full" id="inspectButton" disabled>开始检查 <span class="button-icon arrow-icon" aria-hidden="true"></span></button><div class="action-note">结果分为已发现、疑似、未发现三档。疑似结果必须人工复核。</div></section>
+          </div>
+          <section class="result-section"><div class="section-head"><div><div class="card-kicker">检查结论</div><h3>检查结果</h3></div><span class="result-state" id="resultState">尚未开始</span></div><div id="resultEmpty" class="result-empty">上传图片并开始检查后，这里会显示显式标识、隐式标识和复核建议。</div><div id="resultBody" class="result-body hidden"><div class="result-summary"><div class="status-block"><span class="status-label">显式标识</span><strong id="statusText">—</strong><span id="statusConfidence" class="confidence">—</span></div><div class="status-block"><span class="status-label">隐式标识</span><strong id="metadataText">—</strong><span id="metadataDetail" class="confidence">—</span></div><div class="status-block"><span class="status-label">图片信息</span><strong id="imageInfo">—</strong><span id="checkedAt" class="confidence">—</span></div></div><div class="result-detail-grid"><div><div class="detail-title">判定依据</div><p id="explanation">—</p><div class="tag-row" id="markerTags"></div></div><div><div class="detail-title">文件元数据</div><div id="metadataList" class="metadata-list"></div></div></div><div class="review-callout"><span class="callout-icon info-icon" aria-hidden="true"></span><div><strong>人工复核提示</strong><p id="reviewTip">—</p></div></div></div></section>
+          <section class="write-section"><div class="section-head"><div><div class="card-kicker">隐式标识</div><h3>写入 / 读取文件元数据</h3></div><span class="result-state">PNG · JPEG</span></div><div class="write-grid"><div class="write-form"><label>标识内容（JSON）<textarea id="metadataPayload">{"generated_by":"","source":"","created_at":""}</textarea></label><div class="button-row"><button class="secondary-button" id="writeButton" disabled>写入并下载副本</button><button class="ghost-button" id="readButton" disabled>读取当前元数据</button></div><div class="write-note">写入会生成新副本，不覆盖原文件。PNG 写入文本块，JPEG 写入 EXIF UserComment。</div></div><div id="readResult" class="read-result"><span>读取结果会显示在这里</span></div></div></section>
+        </section>
+        <section id="tab-register" class="tab-panel hidden"><div class="page-head"><div><div class="eyebrow">02 / 来源登记</div><h2>作品素材来源登记</h2><p>为每件作品保留创作者、来源、许可与标识自查记录。</p></div><button class="secondary-button" id="exportButton">导出 CSV <span class="button-icon download-icon" aria-hidden="true"></span></button></div><div class="register-layout"><section class="card form-card"><div class="card-kicker">新建登记</div><h3>登记一件作品</h3><form id="recordForm"><label>作品名称<input name="title" placeholder="例如：江岸春日海报" required></label><label>创作者 / 机构<input name="creator" placeholder="姓名或机构" required></label><label>素材来源<textarea name="source" placeholder="提示词、参考图、拍摄素材或授权方" required></textarea></label><div class="form-two"><label>许可 / 权利状态<input name="license" placeholder="自有 / 已获授权 / CC BY" required></label><label>标识自查结论<select name="status" required><option value="已发现显式标识">已发现显式标识</option><option value="已补写隐式标识">已补写隐式标识</option><option value="未发现，待复核">未发现，待复核</option><option value="不适用">不适用</option></select></label></div><label>备注（可选）<textarea name="notes" placeholder="版本号、审批人、发布渠道等"></textarea></label><button class="primary-button full" type="submit">保存登记 <span class="button-icon arrow-icon" aria-hidden="true"></span></button><div id="formMessage" class="form-message"></div></form></section><section class="card table-card"><div class="table-head"><div><div class="card-kicker">已登记作品</div><h3>登记记录</h3></div><span class="count-pill" id="recordCount">0 件</span></div><div class="table-wrap"><table><thead><tr><th>作品</th><th>创作者</th><th>来源与许可</th><th>标识结论</th><th>登记时间</th></tr></thead><tbody id="recordRows"><tr><td colspan="5" class="table-empty">还没有登记记录</td></tr></tbody></table></div></section></div></section>
+        <section id="tab-guide" class="tab-panel hidden"><div class="page-head"><div><div class="eyebrow">03 / 使用与验收</div><h2>验收说明</h2><p>按 5 分钟现场演示顺序组织，所有数据均在本机保存。</p></div><span class="boundary-badge large">红线：不提供去标识功能</span></div><div class="guide-grid"><article class="guide-card"><div class="guide-no">01</div><h3>检查显式标识</h3><p>上传带有“豆包生成 / 即梦生成 / AI生成 / AIGC”等角落文字的图片，工具通过 OCR 和角落候选检测给出结果。</p><div class="guide-foot">验收重点 · 20 张图片正确判断 ≥ 18 张</div></article><article class="guide-card"><div class="guide-no">02</div><h3>读写隐式标识</h3><p>为 PNG 写入 AIGC_Provenance 文本块，为 JPEG 写入 EXIF UserComment。下载新副本后可再次读取核验。</p><div class="guide-foot">验收重点 · 写入后可读回</div></article><article class="guide-card"><div class="guide-no">03</div><h3>登记并导出</h3><p>填写作品、创作者、来源、许可和自查结论，登记表保存在 data/registry.json，可一键导出 UTF-8 CSV。</p><div class="guide-foot">验收重点 · 登记表可导出</div></article><article class="guide-card dark"><div class="guide-no">04</div><h3>判断边界</h3><p>工具输出“检查提示”，不作法律定性。未发现显式标识不等于作品一定不是 AI 生成，仍需结合来源与发布场景复核。</p><div class="guide-foot">说明完整 · 可追溯 · 不改原图</div></article></div><div class="demo-script"><div class="card-kicker">5 分钟演示流程</div><div class="script-row"><b>0:00</b><span>打开“标识自查”，点击带显式标识样例，展示 OCR 命中词与图片信息。</span></div><div class="script-row"><b>1:20</b><span>切换到带隐式标识样例，展示文件元数据读取。</span></div><div class="script-row"><b>2:10</b><span>输入 JSON，写入并下载副本，再把副本读回，展示前后结果一致。</span></div><div class="script-row"><b>3:30</b><span>登记一件作品，切到“作品登记”展示记录和 CSV 导出。</span></div><div class="script-row"><b>4:30</b><span>说明红线和人工复核边界，结束演示。</span></div></div></section>
+      </main>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

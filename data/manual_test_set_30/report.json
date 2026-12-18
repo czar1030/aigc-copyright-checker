@@ -1,0 +1,374 @@
+{
+  "source": "Picsum Photos public image service",
+  "seed_range": "31-60",
+  "total": 30,
+  "visible_marker_correct": 30,
+  "visible_marker_accuracy": 1.0,
+  "implicit_metadata_correct": 30,
+  "implicit_metadata_accuracy": 1.0,
+  "passed": true,
+  "desktop_copy": true,
+  "rows": [
+    {
+      "file": "显式_01.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-31/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_02.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-32/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_03.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-33/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_04.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-34/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_05.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-35/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_06.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-36/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_07.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-37/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_08.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-38/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_09.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-39/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_10.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-40/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_01.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-41/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_02.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-42/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_03.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-43/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_04.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-44/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_05.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-45/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_06.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-46/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_07.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-47/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_08.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-48/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_09.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-49/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_10.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-50/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "隐式_01.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-51/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_02.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-52/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "疑似存在显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_03.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-53/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "疑似存在显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_04.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-54/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_05.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-55/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_06.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-56/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "疑似存在显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_07.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-57/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_08.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-58/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_09.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-59/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_10.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-manual-60/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    }
+  ],
+  "desktop_root": "C:\\Users\\39620\\Desktop\\素材"
+}

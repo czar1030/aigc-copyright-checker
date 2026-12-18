@@ -1,0 +1,903 @@
+{
+  "source": "Picsum Photos public image service",
+  "seed_range": "61-120",
+  "total": 60,
+  "groups": {
+    "显式AI标识": 20,
+    "无标识": 20,
+    "隐式元数据标识": 20
+  },
+  "visible_marker_correct": 60,
+  "visible_marker_accuracy": 1.0,
+  "implicit_metadata_correct": 60,
+  "implicit_metadata_accuracy": 1.0,
+  "metadata_readback": 20,
+  "registered": 60,
+  "csv_exported": true,
+  "passed": true,
+  "rows": [
+    {
+      "file": "显式_01.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-061/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "豆包生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_02.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-062/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "即梦生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_03.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-063/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AI生成",
+        "AI生成内容"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_04.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-064/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "人工智能生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_05.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-065/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AIGC"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_06.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-066/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AI generated"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_07.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-067/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "豆包生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_08.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-068/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "即梦生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_09.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-069/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AI生成",
+        "AI生成内容"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_10.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-070/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "人工智能生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_11.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-071/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AIGC"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_12.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-072/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AI generated"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_13.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-073/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "豆包生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_14.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-074/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "即梦生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_15.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-075/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AI生成",
+        "AI生成内容"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_16.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-076/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "人工智能生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_17.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-077/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AIGC"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_18.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-078/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "AI generated"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_19.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-079/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "豆包生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "显式_20.png",
+      "group": "显式AI标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-080/1200/800",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "已发现显式标识",
+      "marker_hits": [
+        "即梦生成"
+      ],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_01.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-081/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_02.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-082/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_03.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-083/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_04.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-084/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_05.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-085/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_06.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-086/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_07.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-087/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_08.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-088/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_09.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-089/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_10.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-090/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_11.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-091/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_12.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-092/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_13.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-093/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_14.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-094/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_15.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-095/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_16.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-096/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_17.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-097/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_18.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-098/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_19.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-099/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "无标识_20.jpg",
+      "group": "无标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-100/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": []
+    },
+    {
+      "file": "隐式_01.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-101/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_02.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-102/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_03.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-103/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_04.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-104/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_05.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-105/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_06.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-106/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_07.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-107/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_08.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-108/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_09.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-109/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_10.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-110/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_11.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-111/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_12.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-112/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_13.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-113/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_14.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-114/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_15.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-115/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_16.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-116/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_17.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-117/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_18.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-118/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_19.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-119/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "未发现显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "隐式_20.jpg",
+      "group": "隐式元数据标识",
+      "source_url": "https://picsum.photos/seed/aigc-round2-120/1200/800",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "metadata_readback": true,
+      "status": "疑似存在显式标识",
+      "marker_hits": [],
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    }
+  ]
+}

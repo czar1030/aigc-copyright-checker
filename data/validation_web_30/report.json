@@ -1,0 +1,373 @@
+{
+  "source": "Picsum Photos public image service",
+  "total": 30,
+  "visible_marker_correct": 30,
+  "visible_marker_accuracy": 1.0,
+  "implicit_metadata_correct": 30,
+  "implicit_metadata_accuracy": 1.0,
+  "registered": 30,
+  "csv_exported": true,
+  "passed": true,
+  "rows": [
+    {
+      "file": "marked_01.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-01/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_02.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-02/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_03.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-03/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_04.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-04/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_05.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-05/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_06.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-06/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_07.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-07/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_08.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-08/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_09.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-09/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "marked_10.png",
+      "source_url": "https://picsum.photos/seed/aigc-check-10/1200/800",
+      "expected_type": "显式标识",
+      "expected_visible": true,
+      "predicted_visible": true,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "已发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_11.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-11/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_12.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-12/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_13.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-13/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_14.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-14/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_15.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-15/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_16.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-16/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_17.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-17/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_18.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-18/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_19.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-19/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "未发现显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "plain_20.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-20/1200/800",
+      "expected_type": "无标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": false,
+      "predicted_implicit": false,
+      "status": "疑似存在显式标识",
+      "metadata_hits": []
+    },
+    {
+      "file": "implicit_21.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-21/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_22.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-22/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_23.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-23/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_24.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-24/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_25.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-25/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "疑似存在显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_26.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-26/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_27.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-27/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "疑似存在显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_28.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-28/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_29.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-29/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    },
+    {
+      "file": "implicit_30.jpg",
+      "source_url": "https://picsum.photos/seed/aigc-check-30/1200/800",
+      "expected_type": "隐式标识",
+      "expected_visible": false,
+      "predicted_visible": false,
+      "expected_implicit": true,
+      "predicted_implicit": true,
+      "status": "未发现显式标识",
+      "metadata_hits": [
+        "exif",
+        "EXIF:UserComment"
+      ]
+    }
+  ]
+}
