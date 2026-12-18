@@ -3,6 +3,23 @@ const $ = (selector) => document.querySelector(selector);
 const imageInput = $('#imageInput');
 const dropzone = $('#dropzone');
 
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  const toggle = $('#themeToggle');
+  if (!toggle) return;
+  const dark = theme === 'dark';
+  toggle.textContent = dark ? '浅色' : '深色';
+  toggle.setAttribute('aria-label', dark ? '切换浅色模式' : '切换深色模式');
+}
+
+const savedTheme = window.localStorage.getItem('aigc-theme');
+applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+$('#themeToggle')?.addEventListener('click', () => {
+  const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  window.localStorage.setItem('aigc-theme', nextTheme);
+  applyTheme(nextTheme);
+});
+
 function setFile(file) {
   if (!file) return;
   if (!/^image\/(png|jpeg)$/.test(file.type) && !/\.(png|jpe?g)$/i.test(file.name)) {

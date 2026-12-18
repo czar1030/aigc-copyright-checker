@@ -28,7 +28,7 @@ cd aigc-copyright-checker
 在 PowerShell 中运行：
 
 ```powershell
-cd "AIGC作品标识版权自查工具"
+cd aigc-copyright-checker
 python -m pip install -r requirements.txt
 .\run_local.ps1
 ```
