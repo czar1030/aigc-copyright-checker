@@ -16,6 +16,15 @@
 
 ## 启动
 
+从 GitHub 获取项目：
+
+```powershell
+git clone https://github.com/czar1030/aigc-copyright-checker.git
+cd aigc-copyright-checker
+```
+
+也可以在仓库页面选择“Code > Download ZIP”，解压后进入项目目录。
+
 在 PowerShell 中运行：
 
 ```powershell
