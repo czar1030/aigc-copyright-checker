@@ -10,10 +10,12 @@ function applyTheme(theme) {
   const dark = theme === 'dark';
   toggle.textContent = dark ? '浅色' : '深色';
   toggle.setAttribute('aria-label', dark ? '切换浅色模式' : '切换深色模式');
+  toggle.setAttribute('aria-pressed', String(dark));
 }
 
 const savedTheme = window.localStorage.getItem('aigc-theme');
-applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+applyTheme(savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : systemTheme);
 $('#themeToggle')?.addEventListener('click', () => {
   const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   window.localStorage.setItem('aigc-theme', nextTheme);
