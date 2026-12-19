@@ -225,7 +225,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   .app-layout { grid-template-columns: 1fr; }
   .sidebar { min-height: auto; padding: 14px 18px; display: block; border-right: 0; border-bottom: 1px solid var(--line); }
   .side-label, .side-rule, .safe-box, .side-foot { display: none; }
-  .sidebar { display: flex; flex-wrap: wrap; gap: 4px; align-items: stretch; }
+  .sidebar { display: flex; flex-direction: row; flex-wrap: wrap; gap: 4px; align-items: stretch; }
   .nav-item { width: auto; min-height: auto; margin-right: 0; display: inline-flex; }
   .nav-item small { display: none; }
   .main-area { padding: 27px 24px 48px; }
