@@ -217,12 +217,16 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 :root[data-theme="dark"] .status-block strong, :root[data-theme="dark"] .result-detail-grid p, :root[data-theme="dark"] .metadata-list b, :root[data-theme="dark"] .read-result strong, :root[data-theme="dark"] .table-card td strong { color: #d8e9e6; }
 :root[data-theme="dark"] .guide-card, :root[data-theme="dark"] .card, :root[data-theme="dark"] .result-section, :root[data-theme="dark"] .write-section { background: #183236; }
 :root[data-theme="dark"] .guide-card p, :root[data-theme="dark"] .script-row, :root[data-theme="dark"] .table-card td { color: #b4c8c6; }
+:root[data-theme="dark"] .safe-box { background: #1b3a3d; }
+:root[data-theme="dark"] .safe-box p { color: #b6ccca; }
+:root[data-theme="dark"] .side-rule { background: #2d4a4c; }
 
 @media (max-width: 1100px) {
   .app-layout { grid-template-columns: 1fr; }
   .sidebar { min-height: auto; padding: 14px 18px; display: block; border-right: 0; border-bottom: 1px solid var(--line); }
   .side-label, .side-rule, .safe-box, .side-foot { display: none; }
-  .nav-item { width: auto; min-height: auto; margin-right: 4px; display: inline-flex; }
+  .sidebar { display: flex; flex-wrap: wrap; gap: 4px; align-items: stretch; }
+  .nav-item { width: auto; min-height: auto; margin-right: 0; display: inline-flex; }
   .nav-item small { display: none; }
   .main-area { padding: 27px 24px 48px; }
   .inspect-grid { grid-template-columns: 1fr 1fr; }
