@@ -12,7 +12,16 @@
 
 - **前端**：`templates/index.html`、`static/app.css`、`static/app.js`，负责页面布局、上传交互、结果展示和登记表操作。
 - **后端**：`app.py` 提供 Flask 页面和接口，负责 OCR 显式标识检查、PNG/JPEG 元数据读写和 CSV 导出。
-- **数据存储**：登记记录写入 `data/registry.json`，演示样例和 20 张验收图片保存在 `data/`。当前版本不需要单独安装数据库，适合现场离线演示。
+- **数据存储**：登记记录以本机 SQLite 数据库 `data/registry.sqlite3` 为主存储，应用启动时自动建表。另写入同内容的 `data/registry.json` 人类可读镜像，便于备份、查看和旧脚本兼容。两者都只在本机保存，不上传云端，也不需要单独安装数据库服务。
+- **数据持久化**：保存登记后重启 Flask 服务，记录仍从 SQLite 读回。导出接口从数据库读取当前记录并生成 UTF-8 CSV。
+
+## 模型、依赖与引用
+
+- **显式标识识别**：使用 `rapidocr_onnxruntime` 的 RapidOCR 本地 OCR 推理，模型文件由该 Python 包首次安装时提供。图片不会发送到第三方 API。OCR 不可用时，工具仍可完成元数据读写和来源登记。
+- **图像处理**：使用 Pillow 读取和写入 PNG 文本块、JPEG EXIF，使用 OpenCV / NumPy 做角落候选检测。
+- **Web 框架**：使用 Flask 提供本机页面和接口，登记数据库使用 Python 标准库 `sqlite3`。
+- **项目与规范链接**：RapidOCR 项目见 [RapidAI/RapidOCR](https://github.com/RapidAI/RapidOCR)，Pillow 文档见 [pillow.readthedocs.io](https://pillow.readthedocs.io/)，Flask 文档见 [flask.palletsprojects.com](https://flask.palletsprojects.com/)，SQLite 文档见 [sqlite.org/docs.html](https://sqlite.org/docs.html)。AIGC 标识背景以[国家网信办官网](https://www.cac.gov.cn/)发布的法规政策为准，项目只做技术自查，不替代法律意见。
+- **测试素材来源**：`data/validation_web_30/` 和 `data/validation_web_60_new/` 中的网络底图由 [Picsum Photos](https://picsum.photos/) 测试接口生成，报告内保留来源地址；`素材/` 是本项目准备的本地演示副本。
 
 ## 启动
 

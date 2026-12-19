@@ -4,6 +4,7 @@ import csv
 import io
 import json
 import re
+import sqlite3
 import uuid
 from datetime import datetime
 from pathlib import Path
@@ -23,6 +24,8 @@ ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
 SAMPLE_DIR = DATA_DIR / "samples"
 REGISTRY_PATH = DATA_DIR / "registry.json"
+REGISTRY_DB_PATH = DATA_DIR / "registry.sqlite3"
+REGISTRY_FIELDS = ["id", "created_at", "title", "creator", "source", "license", "status", "marker_check", "notes"]
 SAMPLE_DIR.mkdir(parents=True, exist_ok=True)
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -50,17 +53,61 @@ def now_text() -> str:
     return datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
 
-def load_registry() -> list[dict]:
+def _open_registry_db() -> sqlite3.Connection:
+    connection = sqlite3.connect(REGISTRY_DB_PATH)
+    connection.row_factory = sqlite3.Row
+    connection.execute(
+        """
+        CREATE TABLE IF NOT EXISTS records (
+            id TEXT PRIMARY KEY,
+            created_at TEXT NOT NULL,
+            title TEXT NOT NULL,
+            creator TEXT NOT NULL,
+            source TEXT NOT NULL,
+            license TEXT NOT NULL,
+            status TEXT NOT NULL,
+            marker_check TEXT NOT NULL DEFAULT '',
+            notes TEXT NOT NULL DEFAULT ''
+        )
+        """
+    )
+    connection.commit()
+    return connection
+
+
+def _read_registry_json() -> list[dict]:
     if not REGISTRY_PATH.exists():
         return []
     try:
-        return json.loads(REGISTRY_PATH.read_text("utf-8"))
+        value = json.loads(REGISTRY_PATH.read_text("utf-8"))
+        return value if isinstance(value, list) else []
     except (OSError, json.JSONDecodeError):
         return []
 
 
+def load_registry() -> list[dict]:
+    with _open_registry_db() as connection:
+        rows = [dict(row) for row in connection.execute("SELECT * FROM records ORDER BY rowid DESC")]
+        # Import older JSON-only projects once, so existing demos keep their records.
+        if not rows:
+            legacy = _read_registry_json()
+            if legacy:
+                save_registry(legacy)
+                return legacy
+        return rows
+
+
 def save_registry(items: list[dict]) -> None:
-    REGISTRY_PATH.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
+    normalized = [{field: str(item.get(field, "")) for field in REGISTRY_FIELDS} for item in items]
+    with _open_registry_db() as connection:
+        connection.execute("DELETE FROM records")
+        connection.executemany(
+            "INSERT INTO records (id, created_at, title, creator, source, license, status, marker_check, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            [tuple(item[field] for field in REGISTRY_FIELDS) for item in normalized],
+        )
+        connection.commit()
+    # Keep a human-readable mirror for portability and existing validation scripts.
+    REGISTRY_PATH.write_text(json.dumps(normalized, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def read_metadata(image: Image.Image) -> dict:
